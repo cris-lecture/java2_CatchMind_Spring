@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>그림판 & 채팅</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    canvas { border: 1px solid black; display: block; margin-bottom: 10px; }
+    #chat { border: 1px solid gray; height: 200px; overflow-y: scroll; padding: 5px; margin-bottom: 10px; }
+    #msg { width: 70%; }
+  </style>
+</head>
+<body>
+  <h2>🖌️ 그림판</h2>
+
+  <input type="color" id="colorPicker" value="#000000">
+  <button id="clearBtn">🧹 지우기</button>
+  <canvas id="canvas" width="800" height="400"></canvas>
+
+
+  <h2>💬 채팅</h2>
+  <div id="chat"></div>
+  <input id="msg" placeholder="메시지를 입력하세요" />
+  <button onclick="sendMessage()">전송</button>
+
+  <script src="drawing.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>
